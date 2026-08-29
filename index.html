@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>LOW FIRE — American Barbecue</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<a href="#main" class="skip-link">Pular para o conteúdo</a>
+<div class="grain" aria-hidden="true"></div>
+<div class="progress" id="progressBar" role="progressbar" aria-label="Progresso da página" aria-valuemin="0" aria-valuemax="100"></div>
+<a class="mark" href="#hero" aria-label="Low Fire — voltar ao início"><img src="images/logo.png" alt="Low Fire American Barbecue"></a>
+
+<nav class="dotnav" id="dotnav" aria-label="Navegação por seções">
+  <button data-target=".hero-wrap" aria-label="Ir para abertura" class="active"></button>
+  <button data-target=".meat-wrap" aria-label="Ir para fogo e fumaça"></button>
+  <button data-target=".reveal-wrap" aria-label="Ir para defumação"></button>
+  <button data-target=".gallery" aria-label="Ir para a mesa"></button>
+  <button data-target=".teaser" aria-label="Ir para o cardápio"></button>
+  <button data-target=".outro" aria-label="Ir para contato e endereço"></button>
+</nav>
+
+<a class="wa-float" href="https://wa.me/5521993730870?text=Oi!%20Vim%20pelo%20site%20do%20Low%20Fire%20e%20quero%20fazer%20uma%20reserva." target="_blank" rel="noopener" aria-label="Chamar no WhatsApp">
+  <svg viewBox="0 0 24 24"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0012.04 2m0 1.67c2.21 0 4.29.86 5.85 2.42a8.22 8.22 0 012.42 5.82c0 4.55-3.71 8.25-8.27 8.25-1.44 0-2.86-.37-4.1-1.08l-.29-.17-3.11.82.83-3.03-.19-.31a8.2 8.2 0 01-1.26-4.38c0-4.56 3.71-8.27 8.27-8.27"/></svg>
+</a>
+
+<div class="scrollcue" id="scrollcue"><span>Arraste pra baixo</span><div class="line"></div></div>
+
+<main id="main">
+
+<!-- ============ HERO ============ -->
+<section class="hero-wrap" id="hero">
+  <div class="hero-stage" id="heroStage">
+    <div class="hero-img-box"><img src="images/hero.jpg" alt="Burger Low Fire com letreiro neon"></div>
+    <canvas id="fireCanvas" aria-hidden="true"></canvas>
+    <div class="hero-glow"></div>
+    <div class="veil"></div>
+    <div class="hero-content" id="heroContent">
+      <h1 class="hero-logo">LOW <span class="accent">FIRE</span></h1>
+      <div class="hero-sub">American Barbecue — Fogo Lento, Sabor de Verdade</div>
+    </div>
+    <div class="hero-headline" id="heroHeadline">
+      <h2>CADA CORTE PASSA <span>HORAS</span> NO FOGO ANTES DE CHEGAR ATÉ VOCÊ.</h2>
+    </div>
+  </div>
+</section>
+
+<!-- ============ MEAT / FOGO FUMAÇA TEMPO ============ -->
+<section class="meat-wrap">
+  <div class="meat-stage" id="meatStage">
+    <div class="meat-img"><img src="images/meat.jpg" alt="Sanduíche defumado Low Fire"></div>
+    <div class="veil"></div>
+    <div class="meat-words">
+      <h2 class="mword" id="w1">FOGO.</h2>
+      <h2 class="mword" id="w2">FUMAÇA.</h2>
+      <h2 class="mword" id="w3">TEMPO.</h2>
+    </div>
+  </div>
+</section>
+
+<!-- ============ REVEAL (crossfade, sempre vertical) ============ -->
+<section class="reveal-wrap">
+  <div class="reveal-stage" id="revealStage">
+    <div class="reveal-base fill"><img src="images/reveal-base.jpg" alt="Frango defumado Low Fire"></div>
+    <div class="reveal-top fill" id="revealTop"><img src="images/reveal-top.jpg" alt="Ossobuco defumado"></div>
+    <div class="veil"></div>
+    <div class="reveal-caption">
+      <div class="eyebrow">Direto da defumadora</div>
+      <h2>12 HORAS DE FOGO BAIXO.</h2>
+    </div>
+  </div>
+</section>
+
+<!-- ============ GALERIA VERTICAL (sem scroll pro lado) ============ -->
+<section class="gallery">
+  <div class="gallery-head">
+    <span class="eyebrow">A mesa</span>
+    <h2>UM PRATO NUNCA VEM SÓ</h2>
+  </div>
+  <div class="gallery-grid">
+    <div class="gitem tall"><img src="images/gal1.jpg" alt="Burrito Low Fire"><span class="tag">Burrito Low Fire</span></div>
+    <div class="gitem"><img src="images/gal2.jpg" alt="Taco de brisket"><span class="tag">Taco de Brisket</span></div>
+    <div class="gitem"><img src="images/gal3.jpg" alt="Sanduíche completo"><span class="tag">Sanduíche Completo</span></div>
+    <div class="gitem"><img src="images/gal4.jpg" alt="Salada Caesar"><span class="tag">Salada Caesar</span></div>
+    <div class="gitem tall"><img src="images/gal5.jpg" alt="Mac n Cheese"><span class="tag">Mac N Cheese</span></div>
+    <div class="gitem"><img src="images/gal6.jpg" alt="Frango BBQ"><span class="tag">BBQ Chicken Leg</span></div>
+    <div class="gitem"><img src="images/gal7.jpg" alt="Sobremesa"><span class="tag">Sobremesa da Casa</span></div>
+    <div class="gitem"><img src="images/gal8.jpg" alt="Drink Low Fire"><span class="tag">Coquetel Low Fire</span></div>
+  </div>
+</section>
+
+<!-- ============ MENU TEASER -> LEVA PRA OUTRA PÁGINA ============ -->
+<section class="teaser">
+  <div class="teaser-img fill"><img src="images/teaser.jpg" alt="Costela Low Fire"></div>
+  <div class="veil"></div>
+  <div class="teaser-content">
+    <span class="eyebrow">Cardápio completo</span>
+    <h2>QUER VER<br>TUDO O QUE<br>TEM AQUI?</h2>
+    <p>Carnes, sanduíches, acompanhamentos, sobremesas e bebidas — tudo num lugar só, fácil de ler.</p>
+    <a href="cardapio.html" class="btn primary">Ver cardápio completo</a>
+  </div>
+</section>
+
+<!-- ============ OUTRO ============ -->
+<section class="outro" id="outroSection">
+  <div class="outro-img"><img src="images/outro.jpg" alt="Sanduíches Low Fire"></div>
+  <div class="outro-veil"></div>
+  <div class="outro-content">
+    <div class="eyebrow">Você chegou</div>
+    <h2>BEM-VINDO<br>AO LOW FIRE.</h2>
+    <div class="cta-row">
+      <a href="cardapio.html" class="btn primary">Ver cardápio completo</a>
+      <a href="https://wa.me/5521993730870?text=Oi!%20Vim%20pelo%20site%20do%20Low%20Fire%20e%20quero%20reservar%20uma%20mesa." class="btn ghost" target="_blank" rel="noopener">Reservar mesa</a>
+    </div>
+    <div class="outro-grid">
+      <div class="col">
+        <span class="eyebrow">Endereço</span>
+        <p>Rua da Alfândega, 7 — Piso 1<br>Centro, Rio de Janeiro</p>
+        <a href="https://www.google.com/maps/search/?api=1&query=Rua+da+Alf%C3%A2ndega,+7,+Centro,+Rio+de+Janeiro" target="_blank" rel="noopener">Ver no Google Maps ↗</a>
+      </div>
+      <div class="col">
+        <span class="eyebrow">Horário</span>
+        <p>Ter–Dom, 18h às 00h</p>
+      </div>
+      <div class="col">
+        <span class="eyebrow">Redes</span>
+        <a href="https://www.instagram.com/lowfiresmokehouse/" target="_blank" rel="noopener">Instagram</a>
+        <a href="https://wa.me/5521993730870" target="_blank" rel="noopener">WhatsApp — (21) 99373-0870</a>
+      </div>
+    </div>
+    <div class="map-frame">
+      <iframe title="Mapa — Low Fire, Rua da Alfândega, 7, Centro, Rio de Janeiro" src="https://www.google.com/maps?q=Rua+da+Alf%C3%A2ndega,+7,+Centro,+Rio+de+Janeiro&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+    </div>
+    <div class="foot">
+      <span>Low Fire American Barbecue</span>
+      <span>Fogo lento desde sempre</span>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollToPlugin.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>

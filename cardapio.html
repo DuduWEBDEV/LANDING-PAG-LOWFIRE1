@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cardápio — LOW FIRE</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="menu-page">
+
+<canvas class="menu-hero-canvas" id="fireCanvas2" aria-hidden="true"></canvas>
+<div class="grain" aria-hidden="true"></div>
+
+<a href="index.html" class="back-btn">← Voltar para o site</a>
+<a class="mark" href="index.html" aria-label="Low Fire — voltar ao início"><img src="images/logo.png" alt="Low Fire American Barbecue"></a>
+
+<a class="wa-float" href="https://wa.me/5521993730870?text=Oi!%20Vim%20pelo%20card%C3%A1pio%20do%20site%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener" aria-label="Chamar no WhatsApp">
+  <svg viewBox="0 0 24 24"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0012.04 2m0 1.67c2.21 0 4.29.86 5.85 2.42a8.22 8.22 0 012.42 5.82c0 4.55-3.71 8.25-8.27 8.25-1.44 0-2.86-.37-4.1-1.08l-.29-.17-3.11.82.83-3.03-.19-.31a8.2 8.2 0 01-1.26-4.38c0-4.56 3.71-8.27 8.27-8.27"/></svg>
+</a>
+
+<div class="menu-page-wrap">
+
+  <div class="menu-title">
+    <span class="eyebrow">O primeiro American Barbecue do Rio</span>
+    <h1>CARDÁPIO</h1>
+  </div>
+
+  <div class="menu-cats">
+
+    <div class="mcat">
+      <h3>Starters</h3>
+      <div class="mrow"><span class="mname">Palitos de Queijo</span><span class="mprice">R$ 21,90</span></div>
+      <div class="mrow"><span class="mname">Shepherd Pie de Pulled Pork</span><span class="mprice">R$ 22,90</span></div>
+      <div class="mrow"><span class="mname">Shepherd Pie de Cupim</span><span class="mprice">R$ 22,90</span></div>
+      <div class="mrow"><span class="mname">Shepherd Pie de Pulled Beef</span><span class="mprice">R$ 22,90</span></div>
+      <div class="mrow"><span class="mname">Salada Caesar<span class="mnote">1 unid. R$ 14,90</span></span><span class="mprice">R$ 24,90</span></div>
+      <div class="mrow"><span class="mname">Croquete de Brisket<span class="mnote">1 unid. R$ 14,90</span></span><span class="mprice">R$ 24,90</span></div>
+      <div class="mfoot-note">Pergunte disponibilidade</div>
+    </div>
+
+    <div class="mcat">
+      <h3>Combo Degustação</h3>
+      <div class="mrow"><span class="mname">Linguiça, brisket, frango e pulled pork<span class="mnote">acompanha mac n cheese ou fritas + salada à escolha</span></span><span class="mprice">R$ 69,90</span></div>
+    </div>
+
+    <div class="mcat">
+      <h3>From Pit Smoker</h3>
+      <div class="mrow"><span class="mname">Linguiça</span><span class="mprice">R$ 34,90</span></div>
+      <div class="mrow"><span class="mname">Galeto</span><span class="mprice">R$ 36,90</span></div>
+      <div class="mrow"><span class="mname">BBQ Chicken Leg</span><span class="mprice">R$ 36,90</span></div>
+      <div class="mrow"><span class="mname">Pulled Pork <span class="mnote">100g</span></span><span class="mprice">R$ 31,90</span></div>
+      <div class="mrow"><span class="mname">Cupim <span class="mnote">100g</span></span><span class="mprice">R$ 51,90</span></div>
+      <div class="mrow"><span class="mname">Pork Ribs</span><span class="mprice">R$ 59,90</span></div>
+      <div class="mrow"><span class="mname">Brisket <span class="mnote">100g</span></span><span class="mprice">R$ 62,90</span></div>
+      <div class="mrow"><span class="mname">Hammer Steak <span class="mnote">serve 4–5 pessoas</span></span><span class="mprice">R$ 199,80</span></div>
+      <div class="mfoot-note">Todos os pratos acompanham fritas artesanais e uma opção de salada</div>
+    </div>
+
+    <div class="mcat">
+      <h3>Sandwich's</h3>
+      <div class="mrow"><span class="mname">Roast Beef Sandwich</span><span class="mprice">R$ 42,90</span></div>
+      <div class="mrow"><span class="mname">Roast Beef Mozzarella Pork</span><span class="mprice">R$ 52,90</span></div>
+      <div class="mrow"><span class="mname">Pulled Beef Costela Defumada</span><span class="mprice">R$ 43,90</span></div>
+      <div class="mrow"><span class="mname">Burger 200g Defumado</span><span class="mprice">R$ 43,90</span></div>
+      <div class="mrow"><span class="mname">Steak Sandwich</span><span class="mprice">R$ 49,90</span></div>
+      <div class="mrow"><span class="mname">Sandwich de Pastrami <span class="mnote">300g</span></span><span class="mprice">R$ 54,90</span></div>
+      <div class="mfoot-note">Todos os sandwich's acompanham fritas</div>
+    </div>
+
+    <div class="mcat">
+      <h3>Saladas &amp; Acompanhamentos</h3>
+      <div class="mrow"><span class="mname">Salada de Batata</span><span class="mprice">R$ 11,90</span></div>
+      <div class="mrow"><span class="mname">Coleslaw</span><span class="mprice">R$ 11,90</span></div>
+      <div class="mrow"><span class="mname">Couscous</span><span class="mprice">R$ 11,90</span></div>
+      <div class="mrow"><span class="mname">Guacamole com Nachos</span><span class="mprice">R$ 11,90</span></div>
+      <div class="mrow"><span class="mname">Acompanhamento do dia</span><span class="mprice">R$ 11,90</span></div>
+      <div class="mrow"><span class="mname">Mac N Cheese</span><span class="mprice">R$ 16,90</span></div>
+      <div class="mrow"><span class="mname">Arroz Texano</span><span class="mprice">R$ 11,90</span></div>
+      <div class="mrow"><span class="mname">Feijão BBQ</span><span class="mprice">R$ 11,90</span></div>
+      <div class="mrow"><span class="mname">Fritas Artesanais</span><span class="mprice">R$ 16,90</span></div>
+      <div class="mfoot-note">Troque a salada ou acompanhamento do seu prato por outra opção por apenas R$ 3,90</div>
+    </div>
+
+    <div class="mcat">
+      <h3>Sobremesas</h3>
+      <div class="mrow"><span class="mname">Banana Empanada <span class="mnote">com creme de doce de leite</span></span><span class="mprice">R$ 24,90</span></div>
+      <div class="mrow"><span class="mname">Bolo Rancho <span class="mnote">calda e sorvete</span></span><span class="mprice">R$ 24,90</span></div>
+    </div>
+
+    <div class="mcat">
+      <h3>Take Away</h3>
+      <div class="mrow"><span class="mname">250g de Pastrami</span><span class="mprice">R$ 34,90</span></div>
+      <div class="mrow"><span class="mname">250g de Roast Beef</span><span class="mprice">R$ 34,90</span></div>
+      <div class="mrow"><span class="mname">250g de Brisket</span><span class="mprice">R$ 34,90</span></div>
+      <div class="mrow"><span class="mname">Bisnaga de Molho <span class="mnote">500ml</span></span><span class="mprice">R$ 24,90</span></div>
+    </div>
+
+    <div class="mcat">
+      <h3>Bebidas</h3>
+      <div class="mrow"><span class="mname">Refrigerantes</span><span class="mprice">R$ 7,90</span></div>
+      <div class="mrow"><span class="mname">Limonada Defumada <span class="mnote">500ml</span></span><span class="mprice">R$ 14,90</span></div>
+      <div class="mrow"><span class="mname">Caipirinha Defumada</span><span class="mprice">R$ 27,90</span></div>
+      <div class="mrow"><span class="mname">Chopp Artesanal <span class="mnote">300ml</span></span><span class="mprice">R$ 21,90</span></div>
+      <div class="mrow"><span class="mname">Cerveja <span class="mnote">600ml</span></span><span class="mprice">R$ 28,90</span></div>
+      <div class="mrow"><span class="mname">Águas</span><span class="mprice">R$ 6,90</span></div>
+      <div class="mrow"><span class="mname">Cafés</span><span class="mprice">R$ 6,90</span></div>
+    </div>
+
+  </div>
+
+  <div class="menu-banner"><p>Preços e itens podem mudar sem aviso — confirme no restaurante</p></div>
+
+  <div class="menu-bottom-cta">
+    <a href="https://wa.me/5521993730870?text=Oi!%20Vim%20pelo%20card%C3%A1pio%20do%20site%20e%20quero%20fazer%20um%20pedido." class="btn primary" target="_blank" rel="noopener">Pedir pelo WhatsApp</a>
+  </div>
+
+</div>
+
+<script>
+/* fire canvas — same style as the hero, just standalone here */
+const canvas = document.getElementById('fireCanvas2');
+const ctx = canvas.getContext('2d');
+let W,H;
+function resize(){ W=canvas.width=window.innerWidth; H=canvas.height=window.innerHeight; }
+resize(); window.addEventListener('resize', resize);
+const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+let embers = [];
+function spawnEmber(){
+  embers.push({
+    x: W*0.5 + (Math.random()-0.5)*W*0.9, y: H*1.0,
+    r: 1+Math.random()*2.2, vy: 0.4+Math.random()*1.1, vx:(Math.random()-0.5)*0.5,
+    life:0, maxLife: 140+Math.random()*180, hue: 18+Math.random()*22
+  });
+}
+function drawGlow(){
+  const grd = ctx.createRadialGradient(W*0.5,H,10, W*0.5,H, W*0.6);
+  grd.addColorStop(0,'rgba(255,90,20,.22)');
+  grd.addColorStop(1,'rgba(255,90,20,0)');
+  ctx.fillStyle = grd; ctx.fillRect(0,0,W,H);
+}
+function tick(){
+  ctx.clearRect(0,0,W,H);
+  drawGlow();
+  if(Math.random() < 0.5) spawnEmber();
+  for(let i=embers.length-1;i>=0;i--){
+    const p = embers[i]; p.life++;
+    p.y -= p.vy; p.x += p.vx + Math.sin(p.life*0.04)*0.3;
+    const t = p.life/p.maxLife;
+    const alpha = Math.max(0,1-t)*0.55;
+    ctx.beginPath();
+    ctx.fillStyle = `hsla(${p.hue},100%,${55+t*20}%,${alpha})`;
+    ctx.shadowColor = `hsla(${p.hue},100%,55%,${alpha})`;
+    ctx.shadowBlur = 7;
+    ctx.arc(p.x,p.y,p.r,0,Math.PI*2);
+    ctx.fill();
+    if(p.life>p.maxLife) embers.splice(i,1);
+  }
+  requestAnimationFrame(tick);
+}
+if(!reduced) tick(); else drawGlow();
+</script>
+</body>
+</html>
